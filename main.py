@@ -20,7 +20,6 @@ def main():
     if not text.strip():
         raise SystemExit("line is only whitespace, gate needs real text")
     os.makedirs("/output", exist_ok=True)
-    os.chmod("/output", 0o755)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
